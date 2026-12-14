@@ -1,0 +1,12 @@
+Hours_Studied,Attendance,Previous_Score,Sleep_Hours,Final_Result
+2,60,45,5,Fail
+3,65,50,6,Fail
+4,70,55,7,Pass
+5,75,60,7,Pass
+6,80,65,8,Pass
+1,50,35,5,Fail
+7,90,80,8,Pass
+2,55,40,6,Fail
+8,95,85,8,Pass
+3,60,48,5,Fail
+
